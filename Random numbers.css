@@ -1,0 +1,14 @@
+body {
+    text-align: center;
+    font-family: Helvetica, Sans-serif;
+    background-color: rgba(43, 0, 255, 0);
+}
+
+#number {
+    font-size: 320px;
+    color: rgb(255, 0, 0);
+}
+
+#number {
+    cursor: pointer;
+}
