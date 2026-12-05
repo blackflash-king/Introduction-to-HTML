@@ -4,11 +4,11 @@ body {
     background-color: rgba(43, 0, 255, 0);
 }
 
-#number {
+#Num {
     font-size: 320px;
     color: rgb(255, 0, 0);
 }
 
-#number {
+#Num:hover {
     cursor: pointer;
 }

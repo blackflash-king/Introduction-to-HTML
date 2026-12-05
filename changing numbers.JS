@@ -1,25 +1,25 @@
-var number;
-var numbers = ['1; 2; 3; 4; 5; 6; 7; 8; 9; 10;'];
-var stopped = true;
+var num;
+var stop = true
 var t;
+var random = Math.random() * 100
 
 function change() {
-    var random = Math.floor(Math.random() * 6);
-    changingnumbers.InnerHTML = number[random];
+    var random = Math.random() * 100
+    random = Math.floor(random)
+    num.innerHTML = random
 }
 
-function stopStart() {
-    if (stopped) {
-        stopped = false;
-        t = setInterval(change, 100);
-    } else {
-        clearInterval(t);
-        stopped = true;
+function stopstart() {
+    if (random % 2 == 1 && stop == true){
+        stop = false
+        t = set.Interval(change, 100)
     }
-
+    else {
+        clearInterval(t)
+        stop = true
+    }
 }
-
 window.onload = function () {
-    changingnumbers = document.getElementById("number");
-    stopStart();
+    num = document.getElementById("Num")
+    stopstart()
 }
