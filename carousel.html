@@ -6,16 +6,30 @@
                 background-color:blanchedalmond
             }
             h1{
-                
+                text-align: center;
+                text-decoration: underline;
+                text-transform: capitalise;
+            }
+            .carousel-container{
+                display: flex;
+                justify-content:center;
+                align-items: center;
+                height: 300px;
+            }
+            .myslides{
+                display: none;
+                max-height: 100%;
+                max-width: 100%;
             }
         </style>
     </head>
       <body>
         <h1>My favourite games</h1>
-        <div class = "carousel-container"></div>
-
+        <div class = "carousel-container">
         <img class = "myslides" src="Sonic frontiers.jpg">
         <img class = "myslides" src="Baldjo jjs.jpg">
         <img class = "myslides" src="Gekishin squadra.jpg">
+        </div>
+        <script src="carousel.JS"></script>
     </body>
 </html>
